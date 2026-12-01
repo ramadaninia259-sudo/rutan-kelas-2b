@@ -1,0 +1,13 @@
+# File konfigurasi database
+config/database.php
+
+# File sementara
+*.log
+*.tmp
+
+# File sistem Windows
+Thumbs.db
+Desktop.ini
+
+# Folder editor
+.vscode/
